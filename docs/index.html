@@ -7,4 +7,27 @@
 <h1>Weekly Tech Digest</h1>
 <p>Reported reads and Hacker News discussions about technology in everyday life.</p>
 <p><a href="feed.xml">Subscribe via RSS</a></p>
+<main id="issue"></main>
+<script type="module">
+  const id = new URLSearchParams(location.search).get("issue");
+  if (id) {
+    const issue = document.querySelector("#issue");
+    try {
+      const response = await fetch("feed.xml");
+      if (!response.ok) throw new Error("Feed unavailable");
+      const feed = new DOMParser().parseFromString(await response.text(), "application/xml");
+      const item = [...feed.querySelectorAll("item")].find(
+        entry => entry.querySelector("guid").textContent === `urn:weekly-tech-digest:${id}`
+      );
+      if (!item) throw new Error("Issue unavailable");
+      const heading = document.createElement("h2");
+      heading.textContent = item.querySelector("title").textContent;
+      const body = document.createElement("div");
+      body.innerHTML = item.querySelector("description").textContent;
+      issue.append(heading, body);
+    } catch {
+      issue.textContent = "This issue could not be loaded. Try the RSS feed above.";
+    }
+  }
+</script>
 </html>
