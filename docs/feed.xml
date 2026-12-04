@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Weekly Tech Digest</title>
+    <link>https://carey404.github.io/weekly-tech-digest/</link>
+    <description>Reported reads and Hacker News discussions about technology in everyday life.</description>
+    <language>en</language>
+    <atom:link href="https://carey404.github.io/weekly-tech-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Issue 1 — Software for one, smart homes, and real cities in Minecraft</title>
+      <guid isPermaLink="false">urn:weekly-tech-digest:2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0400</pubDate>
+      <description><![CDATA[
+        <p>A pilot issue drawn from the reading shortlist.</p>
+        <h2>Reported reads</h2>
+        <ul>
+          <li><a href="https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html">Not a Coder? With A.I., Just Having an Idea Can Be Enough</a> — Kevin Roose tries building small apps for his own needs. The interesting question is which problems are worth solving when the only user is you.</li>
+          <li><a href="https://apple.news/AhNwiCoxIRx-42M3NDbQvFA">Hackers Stalked Me by Hijacking a Smartwatch for Kids</a> — WIRED’s first-person investigation looks at the privacy stakes of a device families buy for reassurance. Opens in Apple News.</li>
+        </ul>
+        <h2>From Hacker News</h2>
+        <ul>
+          <li><a href="https://github.com/louis-e/arnis">Arnis</a> turns OpenStreetMap data into Minecraft worlds. Try picturing the streets you know as blocks. <a href="https://news.ycombinator.com/item?id=42561711">HN discussion</a></li>
+          <li><a href="https://www.home-assistant.io/voice-pe/">Home Assistant Voice</a> brings voice control into a smart home you run yourself. <a href="https://news.ycombinator.com/item?id=42465463">HN discussion</a></li>
+          <li><a href="https://github.com/kavinsood/yaos">YAOS</a> takes on real-time sync for Obsidian, including what happens when two devices edit the same Markdown files offline. <a href="https://news.ycombinator.com/item?id=47361635">HN discussion</a></li>
+        </ul>
+        <h2>One more</h2>
+        <p><a href="https://news.ycombinator.com/item?id=45451577">Playball</a> brings live MLB games to a terminal. The HN thread links to the project.</p>
+      ]]></description>
+    </item>
+  </channel>
+</rss>
