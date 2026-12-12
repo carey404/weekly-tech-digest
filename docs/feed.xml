@@ -1,48 +1,56 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Weekly Tech Digest</title>
     <link>https://carey404.github.io/weekly-tech-digest/</link>
     <description>Reported reads and Hacker News discussions about technology in everyday life.</description>
     <language>en</language>
-    <atom:link href="https://carey404.github.io/weekly-tech-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://carey404.github.io/weekly-tech-digest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Issue 2: Field-coded apps, off-grid LoRa, and the fight over open DNS</title>
+      <link>https://carey404.github.io/weekly-tech-digest/?issue=2026-W50</link>
+      <guid isPermaLink="false">urn:weekly-tech-digest:2026-W50</guid>
+      <pubDate>Sat, 12 Dec 2026 13:34:36 -0400</pubDate>
+      <description>&lt;p&gt;This week looks at who controls the infrastructure we rely on, from smart garage doors and state power grids to public DNS resolvers and local AI hardware. Along the way, field scientists are building their own reef-monitoring software and an Austrian hobbyist wires an off-grid Alpine hut with LoRa.&lt;/p&gt;&lt;h2&gt;Reported reads&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"&gt;After outcry, Chamberlain decides it doesn&amp;#x27;t own your data&lt;/a&gt; (The Verge): After backlash over an upcoming Terms of Service update that claimed a perpetual, transferable license to customer camera footage, Chamberlain revised the policy to confirm owners keep their rights and made AI video training opt-in. Clauses restricting third-party smart home integrations, however, remain intact.&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/"&gt;West Virginia Is Building America&amp;#x27;s Data-Center Dystopia&lt;/a&gt; (404 Media): Michael Byrne examines how West Virginia&amp;#x27;s House Bill 2014 strips counties of authority to regulate AI data centers and shields microgrid petitions from public records requests, pairing aggressive deregulation with a push to triple state power generation.&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;From Hacker News&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"&gt;No Internet, No Problem: LoRa for an Off-Grid Alpine Hut&lt;/a&gt; (Jakob Maier): Jakob Maier builds a telemetry link from an off-grid solar hut in the Austrian Alps to his parents&amp;#x27; house three kilometers away, verifying line-of-sight with digital elevation data before bridging ESP32-C3 sensors over ESP-NOW and 868 MHz LoRa to a home MQTT dashboard. &lt;a href="https://news.ycombinator.com/item?id=50793627"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/"&gt;They are vibecoding in the field&lt;/a&gt; (fig.blue): A Woods Hole engineer reports from the Reef Futures conference, where marine conservationists with little programming background are using AI coding tools to assemble coral-health annotation apps and run university disease models on GoPro dive footage. &lt;a href="https://news.ycombinator.com/item?id=50797510"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.potluria.com/blog/local-models-are-good-enough-now"&gt;Local models are good enough now&lt;/a&gt; (Alec Potluri): Alec Potluri argues that quantized open-weight models on consumer GPUs now handle everyday coding and automation well enough to offer privacy and independence from cloud APIs, prompting a spirited debate over where local inference still falls short of frontier models. &lt;a href="https://news.ycombinator.com/item?id=50783316"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/"&gt;Cloudflare&amp;#x27;s forced withdrawal of 1.1.1.1 from Belgium&lt;/a&gt; (Cloudflare Blog): Facing daily fines of 100,000 euros under a Brussels court order sought by sports broadcasters to block piracy domains at the DNS level, Cloudflare announced it will pull its public 1.1.1.1 resolver from Belgium on January 2, 2027 rather than maintain country-specific blocklists. &lt;a href="https://news.ycombinator.com/item?id=50836021"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;One more&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"&gt;Tidal will ban fully AI-generated music on December 9&lt;/a&gt; (Ars Technica): Tidal&amp;#x27;s ban on wholly AI-generated tracks took effect on December 9, kicking off a purge of roughly 29 million songs after the service found that synthetic uploads made up 43 percent of recent submissions while 96 percent drew zero streams.&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded>&lt;p&gt;This week looks at who controls the infrastructure we rely on, from smart garage doors and state power grids to public DNS resolvers and local AI hardware. Along the way, field scientists are building their own reef-monitoring software and an Austrian hobbyist wires an off-grid Alpine hut with LoRa.&lt;/p&gt;&lt;h2&gt;Reported reads&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"&gt;After outcry, Chamberlain decides it doesn&amp;#x27;t own your data&lt;/a&gt; (The Verge): After backlash over an upcoming Terms of Service update that claimed a perpetual, transferable license to customer camera footage, Chamberlain revised the policy to confirm owners keep their rights and made AI video training opt-in. Clauses restricting third-party smart home integrations, however, remain intact.&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/"&gt;West Virginia Is Building America&amp;#x27;s Data-Center Dystopia&lt;/a&gt; (404 Media): Michael Byrne examines how West Virginia&amp;#x27;s House Bill 2014 strips counties of authority to regulate AI data centers and shields microgrid petitions from public records requests, pairing aggressive deregulation with a push to triple state power generation.&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;From Hacker News&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"&gt;No Internet, No Problem: LoRa for an Off-Grid Alpine Hut&lt;/a&gt; (Jakob Maier): Jakob Maier builds a telemetry link from an off-grid solar hut in the Austrian Alps to his parents&amp;#x27; house three kilometers away, verifying line-of-sight with digital elevation data before bridging ESP32-C3 sensors over ESP-NOW and 868 MHz LoRa to a home MQTT dashboard. &lt;a href="https://news.ycombinator.com/item?id=50793627"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/"&gt;They are vibecoding in the field&lt;/a&gt; (fig.blue): A Woods Hole engineer reports from the Reef Futures conference, where marine conservationists with little programming background are using AI coding tools to assemble coral-health annotation apps and run university disease models on GoPro dive footage. &lt;a href="https://news.ycombinator.com/item?id=50797510"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.potluria.com/blog/local-models-are-good-enough-now"&gt;Local models are good enough now&lt;/a&gt; (Alec Potluri): Alec Potluri argues that quantized open-weight models on consumer GPUs now handle everyday coding and automation well enough to offer privacy and independence from cloud APIs, prompting a spirited debate over where local inference still falls short of frontier models. &lt;a href="https://news.ycombinator.com/item?id=50783316"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/"&gt;Cloudflare&amp;#x27;s forced withdrawal of 1.1.1.1 from Belgium&lt;/a&gt; (Cloudflare Blog): Facing daily fines of 100,000 euros under a Brussels court order sought by sports broadcasters to block piracy domains at the DNS level, Cloudflare announced it will pull its public 1.1.1.1 resolver from Belgium on January 2, 2027 rather than maintain country-specific blocklists. &lt;a href="https://news.ycombinator.com/item?id=50836021"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;One more&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"&gt;Tidal will ban fully AI-generated music on December 9&lt;/a&gt; (Ars Technica): Tidal&amp;#x27;s ban on wholly AI-generated tracks took effect on December 9, kicking off a purge of roughly 29 million songs after the service found that synthetic uploads made up 43 percent of recent submissions while 96 percent drew zero streams.&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+    </item>
     <item>
       <title>Issue 1 — Software for one, smart homes, and real cities in Minecraft</title>
       <link>https://carey404.github.io/weekly-tech-digest/?issue=2026-12-04</link>
       <guid isPermaLink="false">urn:weekly-tech-digest:2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 -0400</pubDate>
-      <description><![CDATA[
-        <p>A pilot issue drawn from the reading shortlist.</p>
-        <h2>Reported reads</h2>
-        <ul>
-          <li><a href="https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html">Not a Coder? With A.I., Just Having an Idea Can Be Enough</a> — Kevin Roose tries building small apps for his own needs. The interesting question is which problems are worth solving when the only user is you.</li>
-          <li><a href="https://apple.news/AhNwiCoxIRx-42M3NDbQvFA">Hackers Stalked Me by Hijacking a Smartwatch for Kids</a> — WIRED’s first-person investigation looks at the privacy stakes of a device families buy for reassurance. Opens in Apple News.</li>
-        </ul>
-        <h2>From Hacker News</h2>
-        <ul>
-          <li><a href="https://github.com/louis-e/arnis">Arnis</a> turns OpenStreetMap data into Minecraft worlds. Try picturing the streets you know as blocks. <a href="https://news.ycombinator.com/item?id=42561711">HN discussion</a></li>
-          <li><a href="https://www.home-assistant.io/voice-pe/">Home Assistant Voice</a> brings voice control into a smart home you run yourself. <a href="https://news.ycombinator.com/item?id=42465463">HN discussion</a></li>
-          <li><a href="https://github.com/kavinsood/yaos">YAOS</a> takes on real-time sync for Obsidian, including what happens when two devices edit the same Markdown files offline. <a href="https://news.ycombinator.com/item?id=47361635">HN discussion</a></li>
-        </ul>
-        <h2>One more</h2>
-        <p><a href="https://news.ycombinator.com/item?id=45451577">Playball</a> brings live MLB games to a terminal. The HN thread links to the project.</p>
-      ]]></description>
-      <content:encoded><![CDATA[
-        <p>A pilot issue drawn from the reading shortlist.</p>
-        <h2>Reported reads</h2>
-        <ul>
-          <li><a href="https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html">Not a Coder? With A.I., Just Having an Idea Can Be Enough</a> — Kevin Roose tries building small apps for his own needs. The interesting question is which problems are worth solving when the only user is you.</li>
-          <li><a href="https://apple.news/AhNwiCoxIRx-42M3NDbQvFA">Hackers Stalked Me by Hijacking a Smartwatch for Kids</a> — WIRED’s first-person investigation looks at the privacy stakes of a device families buy for reassurance. Opens in Apple News.</li>
-        </ul>
-        <h2>From Hacker News</h2>
-        <ul>
-          <li><a href="https://github.com/louis-e/arnis">Arnis</a> turns OpenStreetMap data into Minecraft worlds. Try picturing the streets you know as blocks. <a href="https://news.ycombinator.com/item?id=42561711">HN discussion</a></li>
-          <li><a href="https://www.home-assistant.io/voice-pe/">Home Assistant Voice</a> brings voice control into a smart home you run yourself. <a href="https://news.ycombinator.com/item?id=42465463">HN discussion</a></li>
-          <li><a href="https://github.com/kavinsood/yaos">YAOS</a> takes on real-time sync for Obsidian, including what happens when two devices edit the same Markdown files offline. <a href="https://news.ycombinator.com/item?id=47361635">HN discussion</a></li>
-        </ul>
-        <h2>One more</h2>
-        <p><a href="https://news.ycombinator.com/item?id=45451577">Playball</a> brings live MLB games to a terminal. The HN thread links to the project.</p>
-      ]]></content:encoded>
+      <description>
+        &lt;p&gt;A pilot issue drawn from the reading shortlist.&lt;/p&gt;
+        &lt;h2&gt;Reported reads&lt;/h2&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html"&gt;Not a Coder? With A.I., Just Having an Idea Can Be Enough&lt;/a&gt; — Kevin Roose tries building small apps for his own needs. The interesting question is which problems are worth solving when the only user is you.&lt;/li&gt;
+          &lt;li&gt;&lt;a href="https://apple.news/AhNwiCoxIRx-42M3NDbQvFA"&gt;Hackers Stalked Me by Hijacking a Smartwatch for Kids&lt;/a&gt; — WIRED’s first-person investigation looks at the privacy stakes of a device families buy for reassurance. Opens in Apple News.&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;h2&gt;From Hacker News&lt;/h2&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="https://github.com/louis-e/arnis"&gt;Arnis&lt;/a&gt; turns OpenStreetMap data into Minecraft worlds. Try picturing the streets you know as blocks. &lt;a href="https://news.ycombinator.com/item?id=42561711"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="https://www.home-assistant.io/voice-pe/"&gt;Home Assistant Voice&lt;/a&gt; brings voice control into a smart home you run yourself. &lt;a href="https://news.ycombinator.com/item?id=42465463"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="https://github.com/kavinsood/yaos"&gt;YAOS&lt;/a&gt; takes on real-time sync for Obsidian, including what happens when two devices edit the same Markdown files offline. &lt;a href="https://news.ycombinator.com/item?id=47361635"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;h2&gt;One more&lt;/h2&gt;
+        &lt;p&gt;&lt;a href="https://news.ycombinator.com/item?id=45451577"&gt;Playball&lt;/a&gt; brings live MLB games to a terminal. The HN thread links to the project.&lt;/p&gt;
+      </description>
+      <content:encoded>
+        &lt;p&gt;A pilot issue drawn from the reading shortlist.&lt;/p&gt;
+        &lt;h2&gt;Reported reads&lt;/h2&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html"&gt;Not a Coder? With A.I., Just Having an Idea Can Be Enough&lt;/a&gt; — Kevin Roose tries building small apps for his own needs. The interesting question is which problems are worth solving when the only user is you.&lt;/li&gt;
+          &lt;li&gt;&lt;a href="https://apple.news/AhNwiCoxIRx-42M3NDbQvFA"&gt;Hackers Stalked Me by Hijacking a Smartwatch for Kids&lt;/a&gt; — WIRED’s first-person investigation looks at the privacy stakes of a device families buy for reassurance. Opens in Apple News.&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;h2&gt;From Hacker News&lt;/h2&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="https://github.com/louis-e/arnis"&gt;Arnis&lt;/a&gt; turns OpenStreetMap data into Minecraft worlds. Try picturing the streets you know as blocks. &lt;a href="https://news.ycombinator.com/item?id=42561711"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="https://www.home-assistant.io/voice-pe/"&gt;Home Assistant Voice&lt;/a&gt; brings voice control into a smart home you run yourself. &lt;a href="https://news.ycombinator.com/item?id=42465463"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="https://github.com/kavinsood/yaos"&gt;YAOS&lt;/a&gt; takes on real-time sync for Obsidian, including what happens when two devices edit the same Markdown files offline. &lt;a href="https://news.ycombinator.com/item?id=47361635"&gt;HN discussion&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;h2&gt;One more&lt;/h2&gt;
+        &lt;p&gt;&lt;a href="https://news.ycombinator.com/item?id=45451577"&gt;Playball&lt;/a&gt; brings live MLB games to a terminal. The HN thread links to the project.&lt;/p&gt;
+      </content:encoded>
     </item>
   </channel>
 </rss>
